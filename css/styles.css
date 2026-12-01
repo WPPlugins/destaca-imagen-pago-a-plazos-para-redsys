@@ -1,0 +1,139 @@
+.rwsp-cart-schedule {
+    font-size: 80%;
+    margin-bottom: 0;
+}
+.rwsp-cart-schedule-list {
+    margin-top: 0;
+}
+.woocommerce-checkout .rwsp-cart-schedule-list,
+.woocommerce-order-received .rwsp-cart-schedule-list {
+    padding-left: 0 !important;
+    list-style: none !important;
+}
+.woocommerce-cart .rwsp-cart-schedule-list li {
+    font-size: 80%;
+}
+.rwsp-cart-schedule-list li > span:first-child {
+    font-weight: bold;
+}
+.rwsp-product-calendar {
+    margin-top: 15px;
+}
+.rwsp-product-calendar .rwsp-cart-schedule-list {
+    font-size: 80%;
+    padding-bottom: 0;
+}
+
+.rwsp-cart-block {
+    padding: 16px 0;
+    border-top: 1px solid hsla(0, 0%, 7%, .11);
+}
+
+.rwsp-cart-block .wc-block-components-totals-item {
+    padding: 5px 0;
+}
+
+.rwsp-cart-block .wc-block-components-totals-item__label small {
+    padding-left: 10px;
+}
+
+body.woocommerce-checkout .rwsp-cart-block {
+    margin-top: 15px;
+    border: 1px solid hsla(0, 0%, 7%, .11);
+    border-radius: 5px;
+}
+
+/*shortcode de precios*/
+/* Contenedor principal con Grid */
+.rwsp_price_grid {
+    display: grid;
+    gap: 20px;
+    /* Crea tantas columnas como quepan, mínimo 280px cada una */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    margin: 20px 0;
+}
+
+/* Caja de cada variación */
+.rwsp_variation_card {
+    border: 1px solid #e0e0e0;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    background-color: #fff;
+    transition: transform 0.2s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.rwsp_variation_card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+/* Títulos y textos */
+.rwsp_variation_title {
+    margin-top: 0;
+    font-size: 1.4rem;
+}
+
+.rwsp_variation_description {
+    font-size: 0.9rem;
+    color: #000;
+    margin: 0;
+}
+
+.rwsp_payment_info {
+    font-style: italic;
+    color: #666;
+    font-size: 0.9rem;
+    margin: 1rem 0 0;
+}
+
+/* Envoltorio de precios */
+.rwsp_price_wrapper {
+    margin: 15px 0;
+    font-size: 1.2rem;
+}
+
+.rwsp_regular_price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 0.9em;
+    margin-right: 8px;
+}
+
+.rwsp_sale_price, .rwsp_final_price {
+    font-weight: bold;
+    font-size: 1.3em;
+    color: #333;
+}
+
+.rwsp_sale_price {
+    color: #e91e63; /* Color destacado para rebajas */
+}
+
+.rwsp_savings_tag {
+    color: #27ae60;
+    font-size: 0.65em;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+/* Formulario y botones */
+.rwsp_cart_form {
+    margin-top: auto; /* Empuja el formulario al fondo de la caja */
+    padding-top: 15px;
+}
+
+.rwsp_qty_input {
+    width: 60px !important;
+    margin: 0 auto 15px auto !important;
+    display: block !important;
+    text-align: center;
+}
+
+.rwsp_add_to_cart_btn {
+    width: 100%;
+    justify-content: center;
+}

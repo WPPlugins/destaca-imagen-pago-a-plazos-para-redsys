@@ -1,0 +1,642 @@
+.toast-title {
+    font-weight: 700
+}
+
+.toast-message {
+    -ms-word-wrap: break-word;
+    word-wrap: break-word
+}
+
+.toast-message a,
+.toast-message label {
+    color: #FFF
+}
+
+.toast-message a:hover {
+    color: #CCC;
+    text-decoration: none
+}
+
+.toast-close-button {
+    position: relative;
+    right: -.3em;
+    top: -.3em;
+    float: right;
+    font-size: 20px;
+    font-weight: 700;
+    color: #FFF;
+    -webkit-text-shadow: 0 1px 0 #fff;
+    text-shadow: 0 1px 0 #fff;
+    opacity: .8;
+    -ms-filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=80);
+    filter: alpha(opacity=80);
+    line-height: 1
+}
+
+.toast-close-button:focus,
+.toast-close-button:hover {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+    opacity: .4;
+    -ms-filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=40);
+    filter: alpha(opacity=40)
+}
+
+.rtl .toast-close-button {
+    left: -.3em;
+    float: left;
+    right: .3em
+}
+
+button.toast-close-button {
+    padding: 0;
+    cursor: pointer;
+    background: 0 0;
+    border: 0;
+    -webkit-appearance: none
+}
+
+.toast-top-center {
+    top: 0;
+    right: 0;
+    width: 100%
+}
+
+.toast-bottom-center {
+    bottom: 0;
+    right: 0;
+    width: 100%
+}
+
+.toast-top-full-width {
+    top: 0;
+    right: 0;
+    width: 100%
+}
+
+.toast-bottom-full-width {
+    bottom: 0;
+    right: 0;
+    width: 100%
+}
+
+.toast-top-left {
+    top: 12px;
+    left: 12px
+}
+
+.toast-top-right {
+    top: 12px;
+    right: 12px
+}
+
+.toast-bottom-right {
+    right: 12px;
+    bottom: 12px
+}
+
+.toast-bottom-left {
+    bottom: 12px;
+    left: 12px
+}
+
+#toast-container {
+    position: fixed;
+    z-index: 999999;
+    pointer-events: none
+}
+
+#toast-container * {
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box
+}
+
+#toast-container>div {
+    position: relative;
+    pointer-events: auto;
+    overflow: hidden;
+    margin: 0 0 6px;
+    padding: 15px 15px 15px 50px;
+    width: 300px;
+    -moz-border-radius: 3px;
+    -webkit-border-radius: 3px;
+    border-radius: 3px;
+    background-position: 15px center;
+    background-repeat: no-repeat;
+    -moz-box-shadow: 0 0 12px #999;
+    -webkit-box-shadow: 0 0 12px #999;
+    box-shadow: 0 0 12px #999;
+    color: #FFF;
+    opacity: .8;
+    -ms-filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=80);
+    filter: alpha(opacity=80)
+}
+
+#toast-container>div.rtl {
+    direction: rtl;
+    padding: 15px 50px 15px 15px;
+    background-position: right 15px center
+}
+
+#toast-container>div:hover {
+    -moz-box-shadow: 0 0 12px #000;
+    -webkit-box-shadow: 0 0 12px #000;
+    box-shadow: 0 0 12px #000;
+    opacity: 1;
+    -ms-filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=100);
+    filter: alpha(opacity=100);
+    cursor: pointer
+}
+
+#toast-container>.toast-info {
+    background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGwSURBVEhLtZa9SgNBEMc9sUxxRcoUKSzSWIhXpFMhhYWFhaBg4yPYiWCXZxBLERsLRS3EQkEfwCKdjWJAwSKCgoKCcudv4O5YLrt7EzgXhiU3/4+b2ckmwVjJSpKkQ6wAi4gwhT+z3wRBcEz0yjSseUTrcRyfsHsXmD0AmbHOC9Ii8VImnuXBPglHpQ5wwSVM7sNnTG7Za4JwDdCjxyAiH3nyA2mtaTJufiDZ5dCaqlItILh1NHatfN5skvjx9Z38m69CgzuXmZgVrPIGE763Jx9qKsRozWYw6xOHdER+nn2KkO+Bb+UV5CBN6WC6QtBgbRVozrahAbmm6HtUsgtPC19tFdxXZYBOfkbmFJ1VaHA1VAHjd0pp70oTZzvR+EVrx2Ygfdsq6eu55BHYR8hlcki+n+kERUFG8BrA0BwjeAv2M8WLQBtcy+SD6fNsmnB3AlBLrgTtVW1c2QN4bVWLATaIS60J2Du5y1TiJgjSBvFVZgTmwCU+dAZFoPxGEEs8nyHC9Bwe2GvEJv2WXZb0vjdyFT4Cxk3e/kIqlOGoVLwwPevpYHT+00T+hWwXDf4AJAOUqWcDhbwAAAAASUVORK5CYII=) !important
+}
+
+#toast-container>.toast-error {
+    background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHOSURBVEhLrZa/SgNBEMZzh0WKCClSCKaIYOED+AAKeQQLG8HWztLCImBrYadgIdY+gIKNYkBFSwu7CAoqCgkkoGBI/E28PdbLZmeDLgzZzcx83/zZ2SSXC1j9fr+I1Hq93g2yxH4iwM1vkoBWAdxCmpzTxfkN2RcyZNaHFIkSo10+8kgxkXIURV5HGxTmFuc75B2RfQkpxHG8aAgaAFa0tAHqYFfQ7Iwe2yhODk8+J4C7yAoRTWI3w/4klGRgR4lO7Rpn9+gvMyWp+uxFh8+H+ARlgN1nJuJuQAYvNkEnwGFck18Er4q3egEc/oO+mhLdKgRyhdNFiacC0rlOCbhNVz4H9FnAYgDBvU3QIioZlJFLJtsoHYRDfiZoUyIxqCtRpVlANq0EU4dApjrtgezPFad5S19Wgjkc0hNVnuF4HjVA6C7QrSIbylB+oZe3aHgBsqlNqKYH48jXyJKMuAbiyVJ8KzaB3eRc0pg9VwQ4niFryI68qiOi3AbjwdsfnAtk0bCjTLJKr6mrD9g8iq/S/B81hguOMlQTnVyG40wAcjnmgsCNESDrjme7wfftP4P7SP4N3CJZdvzoNyGq2c/HWOXJGsvVg+RA/k2MC/wN6I2YA2Pt8GkAAAAASUVORK5CYII=) !important
+}
+
+#toast-container>.toast-success {
+    background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADsSURBVEhLY2AYBfQMgf///3P8+/evAIgvA/FsIF+BavYDDWMBGroaSMMBiE8VC7AZDrIFaMFnii3AZTjUgsUUWUDA8OdAH6iQbQEhw4HyGsPEcKBXBIC4ARhex4G4BsjmweU1soIFaGg/WtoFZRIZdEvIMhxkCCjXIVsATV6gFGACs4Rsw0EGgIIH3QJYJgHSARQZDrWAB+jawzgs+Q2UO49D7jnRSRGoEFRILcdmEMWGI0cm0JJ2QpYA1RDvcmzJEWhABhD/pqrL0S0CWuABKgnRki9lLseS7g2AlqwHWQSKH4oKLrILpRGhEQCw2LiRUIa4lwAAAABJRU5ErkJggg==) !important
+}
+
+#toast-container>.toast-warning {
+    background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGYSURBVEhL5ZSvTsNQFMbXZGICMYGYmJhAQIJAICYQPAACiSDB8AiICQQJT4CqQEwgJvYASAQCiZiYmJhAIBATCARJy+9rTsldd8sKu1M0+dLb057v6/lbq/2rK0mS/TRNj9cWNAKPYIJII7gIxCcQ51cvqID+GIEX8ASG4B1bK5gIZFeQfoJdEXOfgX4QAQg7kH2A65yQ87lyxb27sggkAzAuFhbbg1K2kgCkB1bVwyIR9m2L7PRPIhDUIXgGtyKw575yz3lTNs6X4JXnjV+LKM/m3MydnTbtOKIjtz6VhCBq4vSm3ncdrD2lk0VgUXSVKjVDJXJzijW1RQdsU7F77He8u68koNZTz8Oz5yGa6J3H3lZ0xYgXBK2QymlWWA+RWnYhskLBv2vmE+hBMCtbA7KX5drWyRT/2JsqZ2IvfB9Y4bWDNMFbJRFmC9E74SoS0CqulwjkC0+5bpcV1CZ8NMej4pjy0U+doDQsGyo1hzVJttIjhQ7GnBtRFN1UarUlH8F3xict+HY07rEzoUGPlWcjRFRr4/gChZgc3ZL2d8oAAAAASUVORK5CYII=) !important
+}
+
+#toast-container.toast-bottom-center>div,
+#toast-container.toast-top-center>div {
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto
+}
+
+#toast-container.toast-bottom-full-width>div,
+#toast-container.toast-top-full-width>div {
+    width: 96%;
+    margin-left: auto;
+    margin-right: auto
+}
+
+.toast {
+    background-color: #030303
+}
+
+.toast-success {
+    background-color: #51A351
+}
+
+.toast-error {
+    background-color: #BD362F
+}
+
+.toast-info {
+    background-color: #2F96B4
+}
+
+.toast-warning {
+    background-color: #F89406
+}
+
+.toast-progress {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 4px;
+    background-color: #000;
+    opacity: .4;
+    -ms-filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=40);
+    filter: alpha(opacity=40)
+}
+
+@media all and (max-width:240px) {
+    #toast-container>div {
+        padding: 8px 8px 8px 50px;
+        width: 11em
+    }
+
+    #toast-container>div.rtl {
+        padding: 8px 50px 8px 8px
+    }
+
+    #toast-container .toast-close-button {
+        right: -.2em;
+        top: -.2em
+    }
+
+    #toast-container .rtl .toast-close-button {
+        left: -.2em;
+        right: .2em
+    }
+}
+
+@media all and (min-width:241px) and (max-width:480px) {
+    #toast-container>div {
+        padding: 8px 8px 8px 50px;
+        width: 18em
+    }
+
+    #toast-container>div.rtl {
+        padding: 8px 50px 8px 8px
+    }
+
+    #toast-container .toast-close-button {
+        right: -.2em;
+        top: -.2em
+    }
+
+    #toast-container .rtl .toast-close-button {
+        left: -.2em;
+        right: .2em
+    }
+}
+
+@media all and (min-width:481px) and (max-width:768px) {
+    #toast-container>div {
+        padding: 15px 15px 15px 50px;
+        width: 25em
+    }
+
+    #toast-container>div.rtl {
+        padding: 15px 50px 15px 15px
+    }
+}
+
+#woocommerce-product-data ul.wc-tabs li.rwsp_split_payment_data_tab a:before {
+    content: '';
+    transform: translateY(3px);
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    background-repeat: no-repeat;
+    background-image: url('./../img/product-menu-icon.svg');
+    background-size: 15px;
+}
+
+.rwsp_split_payment_options {
+    padding: 5px 20px 5px 162px !important;
+}
+
+.rwsp_fields_container input[type="radio"].toggle {
+    display: none;
+}
+
+.rwsp_fields_container input[type="radio"].toggle:checked+label {
+    /* Do something special with the selected state */
+}
+
+.rwsp_fields_container .rwsp-radio input {
+    display: none;
+}
+
+.rwsp_fields_container .rwsp-radio label {
+    cursor: pointer;
+    position: relative;
+    display: block;
+    font-size: 15px;
+    padding: 5px 0 5px 40px !important;
+    float: none !important;
+    width: auto !important;
+}
+
+.rwsp_fields_container input[type="checkbox"],
+.rwsp_fields_container input[type="radio"] {
+    position: absolute;
+    visibility: hidden !important;
+}
+
+.rwsp_fields_container .rwsp-radio label i:before,
+.rwsp_fields_container .rwsp-radio label i:after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    margin-top: -7.5px;
+    box-sizing: border-box;
+}
+
+.rwsp_fields_container .rwsp-radio label i:before {
+    width: 30px;
+    height: 15px;
+    left: 0px;
+    background: #fff;
+    border: 1px solid #e4e3e1;
+    border-radius: 15px;
+}
+
+.rwsp_fields_container .rwsp-radio label i:after {
+
+    width: 15px;
+    height: 15px;
+    left: 15px;
+    background: #BDBDBD;
+    border-radius: 50%;
+    transition: all 200ms ease-out;
+}
+
+.rwsp_fields_container .rwsp-radio input:checked+label i:after {
+    left: 0px;
+    background: #135E96;
+}
+
+/* Free: avisos y comparativa PRO */
+.rwsp_fields_container .rwsp-radio span.rwsp_pro_feature_text {
+    font-size: 14px;
+    color: #666;
+    margin-left: -110px;
+    display: block;
+    font-style: italic;
+    padding-bottom: 10px;
+}
+
+.rwsp_pro_comparison {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.rwsp_pro_comparison h4 {
+    font-size: 15px;
+}
+
+.rwsp_pro_comparison ul li {
+    border-bottom: 1px dotted #000;
+    padding: 5px 0 10px 0;
+    font-size: 13px;
+    padding-right: 20px;
+    min-width: 220px;
+}
+
+.rwsp_pro_comparison ul li:last-child {
+    border-bottom: none;
+}
+
+.rwsp_pro_comparison ul li span {
+    color: #9f9f9f;
+}
+
+.rwsp_pro_comparison ul li a {
+    text-decoration: none !important;
+    padding: 3px 15px !important;
+}
+
+.rwsp-options-panel {
+    border-top: solid 1px #c1c1c1;
+    padding-top: 20px;
+    margin-top: 12px;
+    margin-left: -150px;
+}
+
+.woocommerce_variable_attributes .rwsp-options-panel {
+    margin-left: 0;
+}
+
+.rwsp-options-panel label {
+    font-size: 15px;
+    float: none !important;
+    margin-left: 0 !important;
+}
+
+.rwsp-options-panel input[name="_rwsp_installments_total"] {
+    width: 100px !important;
+    text-align: center;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.rwsp-options-panel input[name="_rwsp_installments_time"] {
+    width: 100px !important;
+    text-align: center;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.rwsp-options-panel select[name="_rwsp_installments_period"] {
+    width: 100px !important;
+    text-align: center;
+    margin-left: 5px;
+    margin-right: 5px;
+    float: none !important;
+}
+
+.rwsp-options-panel p.rwsp-info {
+    font-style: italic;
+    margin-top: 0;
+    padding-left: 0;
+}
+
+.rwsp-options-panel input,
+.rwsp-options-panel select {
+    float: none !important;
+}
+
+.rwsp-options-panel input[name="_rwsp_deposit_first"] {
+    width: 143px !important;
+    text-align: center;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.rwsp-options-panel input[name="_rwsp_deposit_time"] {
+    width: 100px !important;
+    text-align: center;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.rwsp-options-panel select[name="_rwsp_deposit_period"] {
+    width: 100px !important;
+    text-align: center;
+    margin-left: 5px;
+    margin-right: 5px;
+    float: none !important;
+}
+
+.rwsp-calendar-wrapper {
+    margin-left: -150px;
+    counter-reset: rwspcalendar;
+}
+
+.woocommerce_variable_attributes .rwsp-calendar-wrapper {
+    margin-left: 0;
+}
+
+
+.rwsp-calendar-row {
+    display: flex;
+    align-items: center;
+    border-top: solid 1px #c1c1c1;
+}
+
+.rwsp-calendar-row p:first-child:before {
+    counter-increment: rwspcalendar;
+    /* Increment the value of section counter by 1 */
+    content: counter(rwspcalendar) " ";
+}
+
+.rwsp-calendar-row p {
+    font-size: 15px;
+    margin-right: 5px;
+}
+
+.rwsp-calendar-row input {
+    float: none !important;
+    width: 150px !important;
+    text-align: center;
+}
+
+.rwsp-calendar-row [name="rwsp_calendar_amount"] {
+    margin-left: 15px;
+}
+
+.rwsp_add_date {
+    margin-left: -150px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.woocommerce_variable_attributes .rwsp_add_date {
+    margin-left: 0;
+}
+
+.order-status.status-partially-error {
+    background: #ffcba6;
+}
+
+.order-status.status-partially-paid {
+    background: #97e5c8;
+}
+
+.jquery-modal.blocker {
+    z-index: 100000;
+}
+
+.rwsp_modal_title {
+    margin-top: 10px;
+    font-size: 25px;
+}
+
+.rwsp_modal_body {}
+
+.rwsp_modal_body p {
+    font-size: 15px;
+}
+
+.rwsp_modal_buttons {
+    margin-top: 20px;
+}
+
+.rwsp_modal_buttons a {
+    position: relative;
+    float: right;
+    padding: 8px 15px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    border-radius: 5px;
+    transition: all 0.2s ease-in-out;
+}
+
+.rwsp_modal_buttons a:hover {
+    opacity: 0.8;
+}
+
+.rwsp_modal_buttons .rwsp_modal_cancel {
+    background: #bb4747;
+    color: white;
+    margin: 0 5px;
+}
+
+.rwsp_modal_buttons .rwsp_modal_confirm {
+    background: #4c8f4c;
+    color: white;
+    margin: 0 5px;
+}
+
+.rwsp_input_error {
+    color: #bb4747 !important;
+    border-color: #bb4747 !important;
+}
+
+.rwsp_example-cont {
+    transform: translateX(-147px);
+    padding-bottom: 10px;
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.woocommerce_variable_attributes .rwsp_example-cont {
+    transform: none;
+}
+
+.rwsp_example-cont h3 {
+    font-size: 15px;
+    margin-bottom: 3px;
+}
+
+.rwsp-guest-orders-warning {
+    margin-top: 15px;
+    margin-left: -145px;
+}
+
+.woocommerce_variable_attributes .rwsp-guest-orders-warning {
+    margin-left: 0;
+}
+
+.rwsp_manual_pay_option {
+    margin: 0 0 5px 0;
+}
+
+.rwsp_modal #rwsp_percentage_value,
+.rwsp_modal #rwsp_fix_value {
+    display: inline-block;
+    width: 100%;
+    margin-top: 10px;
+    border: solid 1px #c1c1c1;
+    font-size: 15px;
+}
+
+#rwsp_pay_preview {
+    padding-top: 10px;
+    font-style: italic;
+    font-size: 13px;
+}
+
+.rwsp_clearfix {
+    clear: both;
+}
+
+#rwsp-diag-panel,
+#rwsp-diag-panel-video {
+    padding: 0 30px 40px;
+}
+
+.rwsp_pro_feat {
+    opacity: 0.65;
+}
+
+a.rwsp_pro_link {
+    text-decoration: none;
+    background: rgba(0, 0, 0, 0.15);
+    padding: 3px 8px;
+    border-radius: 4px;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+a.rwsp_pro_link:hover {
+    color: #3858e9;
+}
+/* Límite de cuotas por fecha del producto */
+.rwsp-options-panel .rwsp-event-adjust-field {
+    margin-top: 15px;
+}
+
+.rwsp-options-panel .rwsp-event-date-field {
+    margin-top: 10px;
+}
+
+.rwsp-options-panel .rwsp-event-date-field input[type="date"] {
+    width: 160px !important;
+    margin: 0 5px 8px 5px;
+}
